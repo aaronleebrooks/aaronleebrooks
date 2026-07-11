@@ -1,16 +1,13 @@
 <div align="center">
 
-# Hi, I'm Aaron Brooks
+# Hi, I'm Aaron — a full-stack engineer in Ithaca, NY.
 
----
+8+ years building K-12 EdTech at PowerSchool, where I've gone from fixing bugs on legacy jQuery apps to leading architecture for micro front-ends and AI-powered assessment tooling.
 
-### Full Stack Software Engineer · Ithaca, NY
+I care about shipping software that's accessible and well-tested. Currently looking for a team where craft and culture matter as much as velocity.
 
-I'm a full-stack software engineer with **8+ years** building customer-facing K-12 EdTech serving **1M+ users** at **99%+ uptime**, specializing in **React**, **TypeScript**, and **Redux**. I've progressed from bug-fixing to leading product-agnostic MFE architecture, AI-powered assessment tooling, and QTI-based test and rubric platforms.
-
-I'm an experienced tech lead who mentors engineers, drives technical strategy, and ships accessible, well-tested software across cross-functional teams. I'm looking for a quality-focused team where craft, mentorship, and shipping thoughtfully matter as much as velocity.
-
-**Currently:** Senior Software Engineer I @ PowerSchool (Jul 2021–Present) — front-end tech lead & epic owner for assessment creator.
+**Currently:** Senior Software Engineer I @ PowerSchool
+**Stack:** React, TypeScript, Redux, Node, AWS Lambda, DynamoDB, OpenSearch
 
 <p>
   <a href="https://skillicons.dev">
