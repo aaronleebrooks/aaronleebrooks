@@ -2,7 +2,7 @@
 
 # Hi, I'm Aaron — a full-stack engineer in Ithaca, NY.
 
-8+ years building K-12 EdTech at PowerSchool, where I've gone from fixing bugs on legacy jQuery apps to leading architecture for micro front-ends and AI-powered assessment tooling.
+8+ years building K-12 EdTech at PowerSchool, where I've gone from fixing bugs on legacy jQuery apps to leading Greenfield architecture for AI-powered assessment tooling.
 
 I care about shipping software that's accessible and well-tested. Currently looking for a team where craft and culture matter as much as velocity.
 
