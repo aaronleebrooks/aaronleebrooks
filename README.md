@@ -7,7 +7,7 @@
 I care about shipping software that's accessible and well-tested. Currently looking for a team where craft and culture matter as much as velocity.
 
 **Currently:** Senior Software Engineer I @ PowerSchool
-**Stack:** React, TypeScript, Redux, Node, AWS Lambda, DynamoDB, OpenSearch
+**Stack:** React, TypeScript, Redux, Node, AWS Lambda, DynamoDB, Jest, Playwright
 
 <p>
   <a href="https://skillicons.dev">
