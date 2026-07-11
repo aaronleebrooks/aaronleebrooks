@@ -2,8 +2,6 @@
 
 # Hi, I'm Aaron Brooks
 
----
-
 ### Full Stack Software Engineer · Ithaca, NY
 
 I'm a full-stack software engineer with **8+ years** building customer-facing K-12 EdTech serving **1M+ users** at **99%+ uptime**, specializing in **React**, **TypeScript**, and **Redux**. I've progressed from bug-fixing to leading product-agnostic MFE architecture, AI-powered assessment tooling, and QTI-based test and rubric platforms.
